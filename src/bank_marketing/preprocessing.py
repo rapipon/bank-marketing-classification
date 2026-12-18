@@ -6,6 +6,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
 HISTORY_INDICATOR = "had_previous_contact"
+# Frozen on development folds before evaluating the held-out period.
+FINAL_ALPHA = 0.01
+FINAL_THRESHOLD = 0.08503766497324444
 DEFERRED_FEATURES = (
     "campaign", "emp.var.rate", "cons.price.idx", "cons.conf.idx",
     "euribor3m", "nr.employed",

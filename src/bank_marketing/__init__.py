@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from bank-marketing!")
+"""Tools for the Bank Marketing notebooks."""

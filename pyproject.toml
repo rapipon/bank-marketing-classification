@@ -1,23 +1,25 @@
 [project]
 name = "bank-marketing"
 version = "0.1.0"
-description = "Add your description here"
+description = "Учебный проект по приоритизации звонков в банковской кампании"
 readme = "README.md"
 authors = [
     { name = "rapipon", email = "rodvasbiev@yandex.ru" }
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "catboost>=1.2.10",
+    "joblib",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "optuna>=5.1.0",
     "pandas>=3.1.2",
     "phik>=0.12.5",
-    "plotly>=7.2.0",
     "scikit-learn>=1.10.0",
+    "scipy",
+    "shap>=0.54.1",
+    "xgboost>=3.4.1",
 ]
-
-[project.scripts]
-bank-marketing = "bank_marketing:main"
 
 [build-system]
 requires = ["uv_build>=0.12.9,<0.13.0"]
